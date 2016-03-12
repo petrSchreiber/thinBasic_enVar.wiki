@@ -37,5 +37,4 @@ The usage is very straightforward - no objects, no complex types, just a bunch o
     String secondCar = envVar_GetItem "MyCars", ",", 2 ' -- Returns "Ferrari 512GT"
 
 ##Where to get support
-Please join us at the heart of ThinBASIC - at official forums. There is dedicated post for this module:
-http://www.thinbasic.com/community/showthread.php?12582-enVar-simple-module-for-handling-of-environment-variables&p=92075#post92075
+Please join us at the heart of ThinBASIC - at official forums. There is dedicated [discussion](http://www.thinbasic.com/community/showthread.php?12582-enVar-simple-module-for-handling-of-environment-variables&p=92075#post92075)for this module.
