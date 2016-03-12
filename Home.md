@@ -31,7 +31,7 @@ The usage is very straightforward - no objects, no complex types, just a bunch o
     envVar_Set "MyCars", "Tesla Model S,Ferrari 512GT"
 
     Long nCars = envVar_GetItemCount "MyCars" ' -- Presumes comma, returns 2
-    nCars = envVar_GetItemCount "MyCars", "," ' -- Separator specified explicitly, returns 2
+    nCars = envVar_GetItemCount "MyCars", "," ' -- Explicit separator, returns 2
 
     String firstCar  = envVar_GetItem "MyCars", ",", 1 ' -- Returns "Tesla Model S"
     String secondCar = envVar_GetItem "MyCars", ",", 2 ' -- Returns "Ferrari 512GT"
