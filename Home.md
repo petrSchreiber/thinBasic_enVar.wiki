@@ -25,7 +25,16 @@ The usage is very straightforward - no objects, no complex types, just a bunch o
     enVar_Remove "MyVariable"
 
     ' -- Returns non-zero value in case the variable does exist
-    enVar_Exists "MyVariable" 
+    enVar_Exists "MyVariable"
+
+    ' -- Set a variable with comma separated values
+    envVar_Set "MyCars", "Tesla Model S,Ferrari 512GT"
+
+    Long nCars = envVar_GetItemCount "MyCars" ' -- Presumes comma, returns 2
+    nCars = envVar_GetItemCount "MyCars", "," ' -- Separator specified explicitly, returns 2
+
+    String firstCar  = envVar_GetItem "MyCars", ",", 1 ' -- Returns "Tesla Model S"
+    String secondCar = envVar_GetItem "MyCars", ",", 2 ' -- Returns "Ferrari 512GT"
 
 ##Where to get support
 Please join us at the heart of ThinBASIC - at official forums. There is dedicated post for this module:
